@@ -54,22 +54,36 @@ export function SectionLabel({ children }: { children: React.ReactNode }) {
   );
 }
 
+const navLinks = [
+  { to: "/collection", label: "Collection" },
+  { to: "/custom-cakes", label: "Custom Cakes" },
+  { to: "/venue", label: "Venue" },
+  { to: "/about", label: "About" },
+  { to: "/visit", label: "Visit" },
+  { to: "/contact", label: "Contact" },
+] as const;
+
 export function Nav() {
   return (
     <header className="fixed top-0 inset-x-0 z-50">
-      <div className="mx-auto max-w-7xl px-6 lg:px-10 py-5 flex items-center justify-between">
-        <a href="#top" className="flex items-baseline gap-2">
+      <div className="mx-auto max-w-7xl px-6 lg:px-10 py-5 flex items-center justify-between backdrop-blur-md bg-cream/60 border-b border-ink/5 rounded-b-2xl">
+        <Link to="/" className="flex items-baseline gap-2">
           <span className="font-display text-2xl tracking-wide">Blanco</span>
-          <span className="eyebrow text-ink-soft">Bake Shop</span>
-        </a>
-        <nav className="hidden md:flex items-center gap-10 text-sm text-ink-soft">
-          <a href="#collection" className="hover:text-ink transition">Collection</a>
-          <a href="#experience" className="hover:text-ink transition">Experience</a>
-          <a href="#custom" className="hover:text-ink transition">Custom Cakes</a>
-          <a href="#venue" className="hover:text-ink transition">Venue</a>
-          <a href="#visit" className="hover:text-ink transition">Visit</a>
+          <span className="eyebrow text-ink-soft hidden sm:inline">Bake Shop</span>
+        </Link>
+        <nav className="hidden lg:flex items-center gap-9 text-sm text-ink-soft">
+          {navLinks.map((l) => (
+            <Link
+              key={l.to}
+              to={l.to}
+              activeProps={{ className: "text-ink font-medium" }}
+              className="hover:text-ink transition"
+            >
+              {l.label}
+            </Link>
+          ))}
         </nav>
-        <a href="https://wa.me/925140568007" className="btn-luxe hidden md:inline-flex !py-3 !px-5 !text-[0.7rem]">
+        <a href="https://wa.me/925140568007" className="btn-luxe !py-3 !px-5 !text-[0.7rem]">
           Order Now
         </a>
       </div>
