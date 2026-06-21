@@ -45,7 +45,7 @@ const reveal: Variants = {
   show: { opacity: 1, y: 0, transition: { duration: 0.9, ease: [0.22, 1, 0.36, 1] as const } },
 };
 
-function SectionLabel({ children }: { children: React.ReactNode }) {
+export function SectionLabel({ children }: { children: React.ReactNode }) {
   return (
     <div className="flex items-center gap-3">
       <span className="h-px w-10 bg-gold/60" />
@@ -54,7 +54,7 @@ function SectionLabel({ children }: { children: React.ReactNode }) {
   );
 }
 
-function Nav() {
+export function Nav() {
   return (
     <header className="fixed top-0 inset-x-0 z-50">
       <div className="mx-auto max-w-7xl px-6 lg:px-10 py-5 flex items-center justify-between">
@@ -77,7 +77,7 @@ function Nav() {
   );
 }
 
-function Hero() {
+export function Hero() {
   const ref = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
   const y1 = useTransform(scrollYProgress, [0, 1], [0, 180]);
@@ -227,7 +227,7 @@ const signature = [
   { name: "Raffaello Cake", desc: "Coconut, almond and white chocolate — feather light.", price: "Rs. 3,800", img: pRaffaello },
 ];
 
-function Collection() {
+export function Collection() {
   return (
     <section id="collection" className="py-28 lg:py-40 bg-cream">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -286,7 +286,7 @@ const experience = [
   { icon: Leaf, title: "Premium Ingredients", body: "Sourced with care. Tasted, tested and chosen for unforgettable flavour." },
 ];
 
-function Experience() {
+export function Experience() {
   return (
     <section id="experience" className="py-28 lg:py-40 bg-mint/40 relative overflow-hidden">
       <div className="absolute inset-0 pointer-events-none opacity-50"
@@ -330,7 +330,7 @@ const customCats = [
   { name: "Bride-To-Be Cakes", img: catBride },
 ];
 
-function Custom() {
+export function Custom() {
   return (
     <section id="custom" className="py-28 lg:py-40 bg-cream">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -389,7 +389,7 @@ const venueTypes = [
   { icon: Users, title: "Family Gatherings" },
 ];
 
-function Venue() {
+export function Venue() {
   return (
     <section id="venue" className="py-28 lg:py-40 bg-ink text-cream relative overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-10 grid lg:grid-cols-12 gap-12 items-center">
@@ -468,7 +468,7 @@ const reviews = [
   },
 ];
 
-function Love() {
+export function Love() {
   return (
     <section className="py-28 lg:py-40 bg-mint/30 relative overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -523,7 +523,7 @@ const catalog = [
   "Bread & Buns", "Biscuits", "Tea Cakes", "Rusk",
 ];
 
-function Catalog() {
+export function Catalog() {
   return (
     <section className="py-28 lg:py-40 bg-cream">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -558,7 +558,7 @@ function Catalog() {
   );
 }
 
-function Visit() {
+export function Visit() {
   return (
     <section id="visit" className="py-28 lg:py-40 bg-mint/40">
       <div className="mx-auto max-w-7xl px-6 lg:px-10 grid lg:grid-cols-2 gap-14 items-center">
@@ -631,7 +631,7 @@ function Visit() {
   );
 }
 
-function FinalCta() {
+export function FinalCta() {
   return (
     <section className="py-28 lg:py-44 bg-cream relative overflow-hidden">
       <div
@@ -658,7 +658,7 @@ function FinalCta() {
   );
 }
 
-function Footer() {
+export function Footer() {
   return (
     <footer className="bg-ink text-cream/70 pt-20 pb-10">
       <div className="mx-auto max-w-7xl px-6 lg:px-10">
@@ -708,20 +708,3 @@ function Footer() {
   );
 }
 
-function Index() {
-  return (
-    <main className="min-h-screen bg-cream text-ink">
-      <Nav />
-      <Hero />
-      <Collection />
-      <Experience />
-      <Custom />
-      <Venue />
-      <Love />
-      <Catalog />
-      <Visit />
-      <FinalCta />
-      <Footer />
-    </main>
-  );
-}
