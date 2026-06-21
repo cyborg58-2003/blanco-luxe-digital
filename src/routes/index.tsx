@@ -583,7 +583,7 @@ function Visit() {
           initial={{ opacity: 0, scale: 0.96 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
+          transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] as const }}
           className="relative"
         >
           <div className="overflow-hidden rounded-[2rem] shadow-[var(--shadow-luxe)] aspect-[4/3]">
