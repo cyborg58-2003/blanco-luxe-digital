@@ -188,14 +188,3 @@
 
 @utility float-a { animation: float-soft 9s ease-in-out infinite; }
 @utility float-b { animation: float-soft-rev 11s ease-in-out infinite; }
-
-@utility scroll-hide {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-
-@layer base {
-  .scroll-hide::-webkit-scrollbar {
-    display: none;
-  }
-}
