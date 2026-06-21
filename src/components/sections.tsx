@@ -152,10 +152,10 @@ export function Hero() {
           </motion.p>
 
           <motion.div variants={reveal} className="mt-10 flex flex-wrap items-center gap-4">
-            <a href="#custom" className="btn-luxe">
+            <a href="/custom-cakes" className="btn-luxe">
               Order Custom Cake <ArrowUpRight className="size-4" />
             </a>
-            <a href="#collection" className="btn-ghost">Explore Signature Collection</a>
+            <a href="/collection" className="btn-ghost">Explore Signature Collection</a>
           </motion.div>
 
           <motion.div variants={reveal} className="mt-14 flex flex-wrap gap-x-12 gap-y-6 items-center">
@@ -359,7 +359,7 @@ export function Custom() {
         <div className="mt-20 grid grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6">
           {customCats.map((c, i) => (
             <motion.a
-              href="#visit"
+              href="/visit"
               key={c.name}
               initial="hidden"
               whileInView="show"
@@ -551,7 +551,7 @@ export function Catalog() {
         <div className="mt-16 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-px bg-ink/10 rounded-3xl overflow-hidden border border-ink/10">
           {catalog.map((c, i) => (
             <motion.a
-              href="#visit"
+              href="/visit"
               key={c}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -665,7 +665,7 @@ export function FinalCta() {
         </p>
         <div className="mt-12 flex flex-wrap justify-center gap-4">
           <a href="https://wa.me/925140568007" className="btn-luxe">Order Now</a>
-          <a href="#venue" className="btn-ghost">Book Celebration</a>
+          <a href="/venue" className="btn-ghost">Book Celebration</a>
         </div>
       </div>
     </section>
@@ -687,10 +687,10 @@ export function Footer() {
           <div>
             <p className="eyebrow text-cream/50">Explore</p>
             <ul className="mt-5 space-y-3 text-sm">
-              <li><a href="#collection" className="hover:text-gold transition">Signature Collection</a></li>
-              <li><a href="#custom" className="hover:text-gold transition">Custom Cakes</a></li>
-              <li><a href="#venue" className="hover:text-gold transition">Celebration Venue</a></li>
-              <li><a href="#visit" className="hover:text-gold transition">Visit Us</a></li>
+              <li><a href="/collection" className="hover:text-gold transition">Signature Collection</a></li>
+              <li><a href="/custom-cakes" className="hover:text-gold transition">Custom Cakes</a></li>
+              <li><a href="/venue" className="hover:text-gold transition">Celebration Venue</a></li>
+              <li><a href="/visit" className="hover:text-gold transition">Visit Us</a></li>
             </ul>
           </div>
           <div>
