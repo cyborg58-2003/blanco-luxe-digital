@@ -1,5 +1,5 @@
 import type { Variants } from "motion/react";
-import { createFileRoute } from "@tanstack/react-router";
+import { Link } from "@tanstack/react-router";
 import { motion, useScroll, useTransform } from "motion/react";
 import { useRef } from "react";
 import {
@@ -38,24 +38,7 @@ import catBride from "@/assets/cat-bride.jpg";
 import venue from "@/assets/venue.jpg";
 import storefront from "@/assets/storefront.jpg";
 
-export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Blanco Bake Shop — Crafted For Life's Sweetest Moments" },
-      {
-        name: "description",
-        content:
-          "Premium cakes, handcrafted desserts and custom celebrations in Wah, Pakistan. Freshly baked daily, complimentary celebration venue.",
-      },
-      { property: "og:title", content: "Blanco Bake Shop" },
-      {
-        property: "og:description",
-        content: "Luxury bakery in Wah. Custom cakes, signature desserts, free celebration venue.",
-      },
-    ],
-  }),
-  component: Index,
-});
+// Shared section components, used across all routes.
 
 const reveal: Variants = {
   hidden: { opacity: 0, y: 28 },
